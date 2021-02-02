@@ -1,6 +1,6 @@
 Let's get started! Follow the steps below to learn how to fork the repo, give it a name, and start coding.
 
-# Step 1: Forking/template-copying the repo
+# Step 1: Forking/copying the repo template
 On this repo, forking one-click process. Simply press **Use this template** to make a copy of the entire repository.
 
 You'll then be asked where you want to fork the repo:
