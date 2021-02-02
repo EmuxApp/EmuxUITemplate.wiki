@@ -21,7 +21,7 @@ Randomly generates a unique string with a specified length and digits.
 
 ### Parameters
 * `length` (integer, default = `16`): The length of the string to generate
-* `digits` (string, default = `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`): the digits to use in the randomly-generated string
+* `digits` (string, default = `"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"`): the digits to use in the randomly-generated string
 
 ### Example
 ```javascript
