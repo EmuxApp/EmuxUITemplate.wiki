@@ -46,6 +46,8 @@ Refer to the `TODO:` comments to learn what you should do next. There's plenty o
 
 It is recommended for you to install [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight) in VSCode to make finding TODOs easier!
 
+Refer to the [Code Reference](https://github.com/EmuxApp/EmuxUITemplate/wiki/Code-Reference) page to learn more about the functions of Emux UI.
+
 ## Committing your changes
 Click the branch icon in the sidebar of VSCode to make a commit. You'll be prompted to enter a short commit message which summarises the changes that you've made. A list of files that have changed since the last commit will appear below the message input. If no files 
 appear, click 🔄. Otherwise, once you've written your message, click ✔️.
