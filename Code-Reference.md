@@ -1,6 +1,6 @@
 Here's a list of features you can use in Emux UI:
 
 * [Core functions](https://github.com/EmuxApp/EmuxUITemplate/wiki/Core-functions)
-* Screens
+* [Screens](https://github.com/EmuxApp/EmuxUITemplate/wiki/Screens)
 * Internationalisation
 * Dialogs
